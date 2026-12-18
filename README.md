@@ -2,6 +2,8 @@
 
 <h1 align="center">Float</h1>
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Maneeshk29/Float)
+
 <p align="center"><b>Flood safety for Greater Houston: know what's coming, where to go, and who can help.</b></p>
 
 <p align="center"><b>Built By Ranya Bhartiya and Maneeshkumar Lillyprabhu.</b></p>
@@ -545,3 +547,7 @@ losses.
 
 <p align="center">Float · Greater Houston · built on the Dell Pro Max with NVIDIA GB10<br>
 Map data © OpenStreetMap contributors · Sources: NWS, USGS, FEMA/OpenFEMA, Open-Meteo, Houston TranStar, City of Houston · Industry data: IBISWorld US Industry Reports (2026)</p>
+
+## License
+
+[MIT](LICENSE) © Maneeshkumar Lillyprabhu
